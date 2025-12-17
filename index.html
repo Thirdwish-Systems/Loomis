@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loomis · Proyecto Automatización Contractual (V5) | ThirdWish Group</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                Loomis <span>/ Project ARK</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#hero" class="active">Inicio</a></li>
+                    <li><a href="#vision">Visión</a></li>
+                    <li><a href="#solucion">Solución</a></li>
+                    <li><a href="#arquitectura">Arquitectura</a></li>
+                    <li><a href="#trazabilidad">Trazabilidad</a></li>
+                    <li><a href="#gobierno">Gobierno</a></li>
+                    <li><a href="#plan">Plan</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div id="progressBar"></div>
+    </header>
+
+    <section id="hero" class="section-slide" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: white;">
+        <div class="container text-center">
+            <span class="badge badge-wip" style="background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.3); padding: 0.5rem 1rem; margin-bottom: 1.5rem;">Fase 1: Estrategia → Hito P1.1</span>
+            <h1 style="color: white; margin-bottom: 1.5rem;">Xynaxis ARK: Gestión de Contratos con IA</h1>
+            <p style="color: #cbd5e1; font-size: 1.4rem; max-width: 800px; margin: 0 auto 3rem auto;">Plataforma inteligente On-Premise que centraliza el conocimiento jurídico bajo el principio de <strong>"Tierra Prometida"</strong>.</p>
+            
+            <div class="alert-info" style="max-width: 900px; margin: 0 auto; text-align: left; display: flex; gap: 1rem; background: rgba(30, 64, 175, 0.2); border: 1px solid var(--accent);">
+                <div style="font-size: 1.5rem;">🛡️</div>
+                <div>
+                    <strong style="color: #93c5fd;">Seguridad y Soberanía (NFR-S.02):</strong>
+                    <p style="margin: 0; color: #dbeafe; font-size: 0.95rem;">
+                        Sistema operando en <strong>Modo Cerrado</strong>: Los datos nunca salen de la red privada de Loomis. <br>
+                        <strong>Loomis:</strong> Responsable de Infraestructura (R.2) y calidad del Corpus (R.3).<br>
+                        <strong>ThirdWish:</strong> Entrega de Arquitectura (P1.1) el 9 de diciembre.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid-3 mt-2" style="max-width: 900px; margin: 2rem auto 0 auto;">
+                <div class="card" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white;">
+                    <div style="font-size: 2rem; color: var(--accent); font-weight: bold;">On-Prem</div>
+                    <small style="color: #94a3b8;">Soberanía Total (NFR-D.01)</small>
+                </div>
+                <div class="card" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white;">
+                    <div style="font-size: 2rem; color: #10b981; font-weight: bold;">100%</div>
+                    <small style="color: #94a3b8;">Auditabilidad (NFR-A.02)</small>
+                </div>
+                <div class="card" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: white;">
+                    <div style="font-size: 2rem; color: #f59e0b; font-weight: bold;">&lt; 10s</div>
+                    <small style="color: #94a3b8;">Respuesta IA (NFR-P.02)</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="vision" class="section-slide">
+        <div class="container">
+            <h2 class="mb-2">Flujo Operativo y Propuesta To-Be</h2>
+            
+            <div class="grid-2 mb-2">
+                <div class="card border-warning">
+                    <div class="card-header"><h4>Pain (Situación Actual)</h4></div>
+                    <ul>
+                        <li>Dispersión de conocimiento jurídico en silos.</li>
+                        <li>Riesgo de errores en mapeo manual Salesforce/VIAVOX.</li>
+                        <li>Cuellos de botella sin trazabilidad de tiempos.</li>
+                    </ul>
+                </div>
+                <div class="card border-success">
+                    <div class="card-header"><h4>Gain (Objetivos ARK)</h4></div>
+                    <ul>
+                        <li>Chat con IA referenciado al corpus de Loomis (FR-A).</li>
+                        <li>Generación automática con datos KYC (FR-B).</li>
+                        <li>Workflow con log de auditoría inmutable (FR-C).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="diagram-container">
+                <h4 class="mb-1">Ciclo de Vida del Contrato (FR-C)</h4>
+                <div class="flow-diagram">
+                    <div class="flow-step">
+                        <h5>Solicitud</h5>
+                        <p>Datos KYC / Salesforce</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step" style="border-color: var(--accent); background: #eff6ff;">
+                        <h5>IA Draft</h5>
+                        <p>Plantilla Maestra</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <h5>Revisión</h5>
+                        <p>Legal / Operativa</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <h5>Aprobación</h5>
+                        <p>Firma / VB Final</p>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step" style="border-color: var(--success-text);">
+                        <h5>Audit Log</h5>
+                        <p>Histórico CA-C</p>
+                    </div>
+                </div>
+                <small class="mt-2" style="display:block;">*Toda acción de rechazo requiere justificación obligatoria para el Dashboard (FR-D).</small>
+            </div>
+        </div>
+    </section>
+
+    <section id="solucion" class="section-slide" style="background: #f1f5f9;">
+        <div class="container">
+            <h2 class="mb-2">Alcance Funcional (FR)</h2>
+            
+            <div class="grid-2">
+                <div class="card border-primary">
+                    <div class="card-header"><h3>FR-A · Asistente Jurídico</h3></div>
+                    <ul>
+                        <li><strong>FR-A.02:</strong> Ingesta de documentos PDF/Word de Loomis.</li>
+                        <li><strong>FR-A.03:</strong> Grounding: Respuestas citando el documento fuente.</li>
+                        <li><strong>NFR-P.02:</strong> Latencia máxima de 10 segundos por consulta.</li>
+                    </ul>
+                    <div class="alert-info mt-2">
+                        <strong>Métrica de Calidad (R.3):</strong>
+                        <table style="margin-top:0.5rem; width:100%; font-size:0.8rem;">
+                            <tr><td>Precisión Mínima UAT</td><td><strong>90%</strong></td></tr>
+                            <tr><td>Estado Corpus</td><td><span class="badge badge-wip">En Recolección</span></td></tr>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="card border-primary">
+                    <div class="card-header"><h3>FR-B · Generador Inteligente</h3></div>
+                    <ul>
+                        <li><strong>FR-B.02:</strong> Motor de reglas para selección de plantillas.</li>
+                        <li><strong>FR-B.03:</strong> Recuperación de datos desde Salesforce/VIAVOX.</li>
+                        <li><strong>CA-B:</strong> Documento generado estructuralmente válido.</li>
+                    </ul>
+                    <div class="alert-warning mt-2">
+                        <strong>Dependencia IT Loomis (R.2):</strong>
+                        <p style="font-size: 0.85rem; margin:0;">Requiere provisión de hardware y accesos a BBDD para iniciar Fase 2.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-2 mt-2">
+                <div class="card border-primary">
+                    <div class="card-header"><h3>FR-C · Workflow Aprobador</h3></div>
+                    <p>Gestión de estados (Borrador, En Revisión, Aprobado). Control de acceso por roles (RBAC) para proteger documentos confidenciales (NFR-A.01).</p>
+                </div>
+                <div class="card border-primary">
+                    <div class="card-header"><h3>FR-D · Monitor de Control</h3></div>
+                    <p>KPIs de gestión: Tiempo medio de aprobación y detección de "Bottlenecks" departamentales mediante el Dashboard centralizado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="arquitectura" class="section-slide">
+        <div class="container">
+            <h2 class="mb-2">Ecosistema Tecnológico</h2>
+            <div class="alert-success">
+                <strong>Soberanía del Dato:</strong> Despliegue en infraestructura controlada por Loomis IT. Cumplimiento estricto con NFR de seguridad bancaria.
+            </div>
+
+            <div class="diagram-container" style="background: white;">
+                <h4 class="mb-1">Arquitectura de Despliegue (Hito P1.1)</h4>
+                <div class="arch-box">
+                    <div class="arch-col" style="background: #f8fafc;">
+                        <div class="arch-title">Capa de Datos</div>
+                        <div class="arch-item">Corpus Legal Loomis</div>
+                        <div class="arch-item">Salesforce API</div>
+                        <div class="arch-item">VIAVOX KYC</div>
+                    </div>
+                    <div style="display:flex; align-items:center; color:var(--text-light);">➜</div>
+                    <div class="arch-col" style="background: #eff6ff; border-color: var(--accent);">
+                        <div class="arch-title">Xynaxis Engine</div>
+                        <div class="arch-item">LLM (Local / On-Prem)</div>
+                        <div class="arch-item">Vector Store (pgVector)</div>
+                        <div class="arch-item">Lógica Workflow</div>
+                    </div>
+                    <div style="display:flex; align-items:center; color:var(--text-light);">➜</div>
+                    <div class="arch-col" style="background: #f0fdf4;">
+                        <div class="arch-title">Capa Usuario</div>
+                        <div class="arch-item">Portal Web (SSO)</div>
+                        <div class="arch-item">Gestor de PDF/Word</div>
+                        <div class="arch-item">Dashboard KPIs</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trazabilidad" class="section-slide" style="background: #f1f5f9;">
+        <div class="container">
+            <h2 class="mb-2">Matriz de Trazabilidad y Aceptación</h2>
+            <p>El "Go-Live" está sujeto a la validación de los siguientes Criterios de Aceptación (CA):</p>
+            
+            <div class="table-wrapper card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID Requisito</th>
+                            <th>Criterio de Aceptación (CA)</th>
+                            <th>Prueba / Evidencia</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>NFR-S.02</td>
+                            <td>Validación "Modo Cerrado"</td>
+                            <td>Intento de conexión externa denegado (IT Loomis)</td>
+                            <td><span class="badge badge-tbd">Pendiente HW</span></td>
+                        </tr>
+                        <tr>
+                            <td>FR-A.03</td>
+                            <td>Precisión de la IA (90-95%)</td>
+                            <td>Dataset de 50 preguntas validadas por Legal</td>
+                            <td><span class="badge badge-wip">En Diseño</span></td>
+                        </tr>
+                        <tr>
+                            <td>FR-B.03</td>
+                            <td>Mapeo de Datos Externos</td>
+                            <td>Generación de 5 contratos con datos reales CRM</td>
+                            <td><span class="badge badge-tbd">TBD</span></td>
+                        </tr>
+                        <tr>
+                            <td>NFR-A.01</td>
+                            <td>Control de Acceso (RBAC)</td>
+                            <td>Prueba de denegación de acceso a rol no autorizado</td>
+                            <td><span class="badge badge-done">Definido</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="gobierno" class="section-slide">
+        <div class="container">
+            <h2 class="mb-2">Gobernanza del Proyecto</h2>
+
+            <div class="grid-3 mb-2">
+                <div class="card border-primary">
+                    <div class="card-header"><h4>🏛️ Comité Dirección</h4></div>
+                    <p>Quincenal (60 min).</p>
+                    <p><strong>Foco:</strong> Gestión de riesgos críticos (R.2) y hitos de fase.</p>
+                </div>
+                <div class="card border-accent">
+                    <div class="card-header"><h4>⚙️ Comité Operativo</h4></div>
+                    <p>Semanal (30 min).</p>
+                    <p><strong>Foco:</strong> Avance en desarrollo y resolución de bloqueos.</p>
+                </div>
+                <div class="card border-success">
+                    <div class="card-header"><h4>🔧 Discovery Sessions</h4></div>
+                    <p>Sesiones de 90 min.</p>
+                    <p><strong>Foco:</strong> Diseño detallado (Sesiones 2.1 a 2.3).</p>
+                </div>
+            </div>
+
+            <div class="card border-warning">
+                <h3>⚠️ Gestión de Riesgos Críticos</h3>
+                <ul>
+                    <li><strong>R.2 (Infraestructura):</strong> La demora en hardware por parte de Loomis desplaza linealmente el cronograma de la Fase 2.</li>
+                    <li><strong>EXC-01 (Coste):</strong> Licencias de terceros (Aranzadi, etc.) están excluidas del coste fijo de implementación.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="plan" class="section-slide" style="background: #f1f5f9;">
+        <div class="container">
+            <h2 class="mb-2">Roadmap de Ejecución (Hitos)</h2>
+            
+            <div class="grid-2 mb-2">
+                <div class="card border-info">
+                    <h4>Fase 1: Estrategia (Actual)</h4>
+                    <ul>
+                        <li><strong>9 Dic:</strong> Entrega Hito P1.1 (Arquitectura).</li>
+                        <li>Firma del Project Plan.</li>
+                        <li>Aprobación de la Matriz de Trazabilidad.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>Fase 2: Desarrollo Core</h4>
+                    <ul>
+                        <li>Sesión 2.1: Definición del Corpus (Hito P1.3).</li>
+                        <li>Sesión 2.2: Diseño del Generador.</li>
+                        <li>Integración Salesforce / VIAVOX.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>Fase 3: UAT y Validación</h4>
+                    <ul>
+                        <li>Sesión 4.1: Prueba de NFR Seguridad.</li>
+                        <li>Sesión 4.2: Validación Precisión IA.</li>
+                        <li>Firma Acta Conformidad Precisión.</li>
+                    </ul>
+                </div>
+                <div class="card border-success">
+                    <h4>Fase 4: Go-Live</h4>
+                    <ul>
+                        <li>Despliegue Productivo.</li>
+                        <li>Sesión 4.3: Firma Acta de Aceptación.</li>
+                        <li>Transferencia a Operaciones.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="text-center mt-2">
+                <small style="color: var(--text-light);">Responsables: Marta Alegret / Luis Egusquiza (Loomis) · José Sánchez Gómez (ThirdWish)</small>
+            </div>
+        </div>
+    </section>
+
+    <div class="deck-controls">
+        <button id="modeToggle" class="btn btn-toggle" onclick="toggleMode()">📺 Modo Presentación</button>
+        <button id="prevBtn" class="btn" onclick="prevSlide()" style="display:none;">↑</button>
+        <button id="nextBtn" class="btn" onclick="nextSlide()" style="display:none;">↓</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
