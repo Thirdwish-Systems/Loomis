@@ -557,3 +557,109 @@ body.presentation-mode h2 {
         display: none;
     }
 }
+
+
+/* Optimizaciones de tamaño para la sección */
+.section-slide {
+    padding: 4rem 2rem;
+    font-size: 1.1rem;
+    /* Aumento general de base */
+}
+
+.section-slide h2 {
+    font-size: 2.5rem;
+    /* Título principal más grande */
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 3rem !important;
+}
+
+/* Cards de Pain & Gain */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem !important;
+}
+
+.card {
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card h4 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.card ul li {
+    font-size: 1.2rem;
+    /* Texto de lista más legible */
+    margin-bottom: 0.8rem;
+    line-height: 1.4;
+}
+
+/* Diagrama de Flujo */
+.diagram-container {
+    background: #f8f9fa;
+    padding: 3rem;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.diagram-container h4 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem !important;
+}
+
+.flow-diagram {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.flow-step {
+    background: white;
+    padding: 1.5rem 1rem;
+    border: 2px solid #dee2e6;
+    border-radius: 10px;
+    flex: 1;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: transform 0.3s;
+}
+
+.flow-step:hover {
+    transform: translateY(-5px);
+    border-color: #007bff;
+}
+
+.flow-step h5 {
+    font-size: 1.2rem;
+    color: #007bff;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.flow-step p {
+    font-size: 1rem;
+    margin: 0;
+    font-weight: 500;
+}
+
+.flow-arrow {
+    font-size: 2rem;
+    color: #adb5bd;
+    font-weight: bold;
+}
+
+.note-text {
+    font-size: 1.1rem;
+    color: #666;
+    font-style: italic;
+}
